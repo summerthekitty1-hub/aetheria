@@ -6,6 +6,6 @@
 /* fine film grain at screen resolution: hides banding in the fog and sky */
 #scene::before {
   content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  opacity: .13; mix-blend-mode: overlay; background-size: 256px 256px;
+  opacity: .06; mix-blend-mode: overlay; background-size: 256px 256px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='256' height='256' filter='url(%23n)'/%3E%3C/svg%3E");
 }
