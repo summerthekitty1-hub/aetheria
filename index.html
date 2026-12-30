@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Aetheria — Where Memories Become Light</title><link rel="preload" as="image" href="assets/motion/009.webp"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="hq.css"><script defer src="app.js"></script><script defer src="hq.js"></script></head>
+<body>
+<main>
+<div id="scene" aria-hidden="true"><img id="front" src="assets/motion/009.webp"><canvas width="1920" height="1210" id="orbit"></canvas><img id="detail" alt="" fetchpriority="high" src="assets/still/009.webp"></div>
+<div class="haze"></div><canvas id="dust" aria-hidden="true"></canvas>
+<header><button class="home" data-view="0">AETHERIA</button>
+<nav><button class="selected" data-panel="World">World</button><button data-panel="Stories">Stories</button><button data-panel="Archive">Archive</button><button data-panel="Companions">Companions</button><button data-panel="About">About</button></nav>
+<button id="audio" aria-pressed="false" aria-label="Toggle ambient wind"><i></i><i></i><i></i><i></i><i></i><span>Sound off</span></button><button id="menu" data-panel="Menu" aria-label="Menu">☰</button></header>
+<div class="rail"><span>✦</span><button id="scroll">Scroll to explore</button></div>
+<section class="hero"><div lang="ja">記憶が光になる場所</div><h1 aria-label="Where memories become light">Where<br>Mem<b>o</b>ries<br>Become<br>Light</h1>
+<button id="enter"><em>✦</em><span>Enter the realm</span><span>→</span></button></section>
+<aside><div class="location">36.2048° N<br>138.2529° E <span>☉</span></div>
+<button class="yuki" data-panel="Companions">Active companion<strong>Yuki <span>→</span></strong>Status: Loyal</button>
+<button class="compass" aria-label="Realm map" data-panel="World"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="#fff8" stroke-dasharray="0.6 4.217"/><path d="M44 56L50 42L56 56L50 53Z"/><g><circle cx="15" cy="44" r="2"/><circle cx="24" cy="53" r="3"/><circle cx="60" cy="74" r="2"/><circle cx="81" cy="58" r="3"/></g></svg></button>
+<div class="steps"><button data-view="0" aria-label="Front view">✦</button><button data-view="1" aria-label="Side view">◎</button><button data-view="2" aria-label="Horizon view">⟡</button><button id="lights" aria-label="Toggle fireflies" aria-pressed="true">✦</button></div></aside>
+<footer><button class="event" data-panel="Lucid Bloom"><img src="assets/motion/113.webp" alt=""><span><small>● Live event</small>Lucid Bloom<time>May 24 – Jun 02</time></span>↗</button>
+<div class="feed"><button data-panel="Archive">✦ &nbsp; World feed</button><button data-panel="Echoes of the River">New story: Echoes of the River<time>May 21</time></button><button data-panel="Companions">Companion update 2.1<time>May 17</time></button><button data-panel="Kyoto">Exhibition in Kyoto<time>May 12</time></button><button data-panel="Archive" aria-label="Open archive">→</button></div></footer>
+</main>
+<dialog><button aria-label="Close" id="close">×</button><article></article></dialog>
+</body></html>
